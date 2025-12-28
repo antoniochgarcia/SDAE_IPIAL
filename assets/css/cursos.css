@@ -36,6 +36,10 @@ main {
   background-color: black;
 }
 
+#title-section h1 {
+  margin-bottom: 100px;
+}
+
 /* .container_curso:not(:first-child) {
    margin-top: 100px; 
 } */
