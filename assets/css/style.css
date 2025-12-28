@@ -173,17 +173,16 @@ section.texto_animado{
     align-items:center;
     text-align: center;
     padding-top: 100px;
-    background-color: rgba(0, 0, 0, .3);
+    background-color: rgba(0, 0, 0, .6);
 }
 
-h2.tex-ani{
+.animated-text{
     position: relative;
-    margin-top: 100px;
     opacity: 0;
     text-align: center;
     transform: translateX(-5%);
     animation: move 2s forwards ease-out;
-    font-size: 28pt;
+    font-size: 2em;
     z-index: 1;
     color: #fff;
 }
