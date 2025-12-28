@@ -214,6 +214,7 @@ main {
   }
 
   .box_slide {
+    margin-top: 50px;
     margin-bottom: -200px;
     width: 450px;
     height: 300px;
